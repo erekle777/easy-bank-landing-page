@@ -26,15 +26,28 @@ body {
 }
 header {
   display: flex;
-  padding: 20px;
+  padding-block: 30px;
+  padding-inline: 165px;
   justify-content: space-between;
 }
-.para {
-  display: inline-flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 20px;
+nav {
+  display: flex;
 }
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+nav li {
+  color: var(--third-color);
+  font-family: "Public Sans", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.108px;
+}
+
 .para p {
   color: var(--third-color);
   font-family: "Public Sans", sans-serif;
@@ -47,6 +60,9 @@ header {
 .box {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 81px;
 }
 .box-1 h1 {
   max-width: 389px;
@@ -58,6 +74,7 @@ header {
   font-weight: 400;
   line-height: 64px; /* 114.286% */
   letter-spacing: -1px;
+  margin-bottom: 24px;
 }
 .box-1 p {
   max-width: 447px;
@@ -68,4 +85,29 @@ header {
   font-weight: 400;
   line-height: 28px; /* 155.556% */
   letter-spacing: -0.281px;
+  margin-bottom: 40px;
+}
+.btn {
+  width: 163px;
+  height: 44px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 28px;
+  color: #ffffff;
+  background-color: #30c88f;
+  border-radius: 22px;
+  padding: 5px;
+  border: 1px solid #30c88f;
+}
+.btn p {
+  color: #fff;
+  font-family: "Public Sans", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px;
+}
+.box-2 {
+  display: flex;
+  justify-content: flex-end;
 }
