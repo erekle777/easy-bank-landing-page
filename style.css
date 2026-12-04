@@ -381,6 +381,7 @@ nav img {
   padding: 20px;
   display: flex;
   justify-content: center;
+  max-width: 100%;
 
   flex-direction: column;
   align-items: center;
@@ -398,7 +399,7 @@ nav img {
 .contact-box form {
   display: flex;
   flex-direction: column;
-  width: 900px;
+  max-width: 100%;
 }
 
 .contact-box form label {
@@ -447,7 +448,7 @@ nav img {
 }
 
 .submit-btn {
-  padding: 16px 418px;
+  padding: 18px 418px;
   background-color: #30c88f;
   border: none;
   color: #fff;
@@ -525,7 +526,7 @@ footer {
     margin-left: 150px;
   }
 }
-@media (max-width: 750px) {
+@media (max-width: 932px) {
   .united {
     margin-left: 70px;
   }
@@ -535,12 +536,46 @@ footer {
     justify-content: center;
   }
   .content h1 {
-    margin-left: 200px;
+    margin-left: 320px;
   }
   .cards-section {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+  }
+  .contact-box {
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media (max-width: 912px) {
+  .contact-box {
+    display: flex;
+    flex-direction: column;
+    padding-inline: 30px;
+  }
+  .submit-btn {
+    padding: 0;
+  }
+}
+@media (max-width: 791px) {
+  .content h1 {
+    margin-left: 270px;
+  }
+}
+@media (max-width: 468px) {
+  footer {
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+  }
+  footer img {
+    margin-top: 30px;
+  }
+  .end {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 150px;
   }
 }
